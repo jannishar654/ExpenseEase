@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login ExpanseEase</title>
+  <link href="https://fonts.googleapis.com/css2?family=Pacifico&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/login.css"> 
+</head>
+
+<body>
+  <div class="signupbox">
+    <div id="sign_up">
+      <h3>ExpanseEase</h3>
+
+      
+      <% if (success) { %>
+        <div style="color: green; font-weight: bold;"><%= success %></div>
+      <% } %>
+      <% if (error) { %>
+        <div style="color: red; font-weight: bold;"><%= error %></div>
+      <% } %>
+
+     
+      <form id="form" method="POST" action="/login">
+        <input class="input" name="email" type="text" placeholder="Email Address" required>
+        <input class="input" name="password" type="password" placeholder="Password" required>
+
+        <button type="submit" id="LogInButton" style="text-decoration: none; padding: 10px 20px; color: white; border-radius: 5px; display: inline-block; background-color: #007BFF;">
+          Log In
+        </button>
+        <br>
+        <span><a href="#">Forgot your password?</a></span>
+        <br><br>
+        <span>Not Registered? <a href="/signup">Create an account</a></span>
+      </form>
+    </div>
+  </div>
+</body>
+
+</html>

@@ -1,0 +1,257 @@
+*{
+    margin:0;
+    padding:0;
+}
+body{
+    height:100vh;
+    width:100%;
+    background:linear-gradient(#0085CA,#CCCCCC);
+    font-family: 'calibri';
+    font-weight: 400;
+    font-style: normal;
+}
+text{
+    color:#ffffff; 
+    font-size:35px;
+    margin-left:  400px ;
+    text-decoration: underline;
+}
+
+  
+#main{
+    height:100vh;
+    width:100%;
+    display:flex;
+}
+#menubar{
+    height:100vh;
+    width:300px;
+    box-shadow: 0 0 10px rgba(178, 233, 245, 0.801);
+    background-color: rgba(255, 255, 255, 0.297);
+    position:absolute;
+    left:-350px;
+   
+}
+#bars{
+    font-size: 30px;
+    position:absolute;
+    left:16px;
+    top:30px;
+   
+}
+#cross{
+    position:absolute;
+    left:270px;
+    top:7px;
+}
+label{
+    cursor:pointer;
+}
+#checkbox{
+   display: none;
+}
+.menuElements{
+    height:60px;
+    width:100%;
+    font-size: 30px;
+    line-height:60px;
+   
+}
+.menuElements a{
+    position:absolute;
+    left:40px;
+    text-decoration: none;
+    color:black;
+}
+#checkbox:checked ~ #main #menubar{
+    left:5px;
+}
+#checkbox:checked ~ #main #bars{
+    opacity:0;
+}
+.menuElements:hover{
+    box-shadow: 0 0 3px white;
+}
+#bars:hover{
+    font-size:33px;
+}
+#cross:hover{
+    font-size: 32px;
+}
+
+/*===========================================*/
+#container{
+    height:90vh;
+    width:65%;
+    position:absolute;
+    left:400px;
+    top:40px;
+   
+}
+#balanceExpanse{
+    height:30%;
+    width:100%;
+    border-radius:15px;
+    background-color:  #000;; 
+    display: flex;
+    justify-content: space-around;
+   
+}
+.balanceExpanseBox{
+    height:50px;
+    width:300px;
+    font-size: 25px;
+    
+    margin:20px;
+    border-radius:50px;
+    background-color:  #ffffff;; 
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    color: #0085CA;
+}
+#balanceInputBox{
+    position: absolute;
+    top:100px;
+    left:350px;
+    border:none;
+    border-radius:5px;
+    padding-left:20px;
+    height:30px;
+    width:200px;
+    outline-color:  #0085CA;;
+    border: 3px solid #0085CA;
+}
+#balanceInputBoxbtn{
+    position: absolute;
+    top:104px;
+    font-size: 15px;
+    left:600px;
+    cursor:pointer;
+   
+
+}
+.inputBoxes{
+    height:10%;
+    width:100%;
+    border-radius:15px;
+    margin-top:13px; 
+     background-color:  #000;; 
+    display:flex;
+    justify-content: space-around;
+    align-items: center;
+    
+}   
+#ExpanseType{
+    height:30px;
+    width:220px;
+    border:none;
+    border-radius:5px;
+    padding-left:15px;
+    outline-color:  #0085CA;
+    margin-right: 15px;
+    border: 3px solid #0085CA;
+}
+
+#price{
+    height:30px;
+    width:220px;
+    border:none;
+    border-radius:5px;
+    padding-left:15px;
+    outline-color:  #0085CA;
+    border: 3px solid #0085CA;
+
+}
+#button{
+    height:25px;
+    width:70px;
+    border:none;
+    cursor:pointer;
+    border-radius:10px;
+    margin-left:15px;
+    padding-right:20px;
+}
+/*======================================================*/
+#ExpanseDetails{
+    height:50%;
+    width:100%;
+    border-radius:15px;
+    margin-top:13px; 
+    background-color:  #000;; 
+    display:flex;
+    flex-direction:column;
+}
+#transactionHeader{
+    margin:10px;
+    display: flex;
+    justify-content: space-between;
+    font-family: 'calibri';
+}
+.transactionContainer{
+    height:35px;
+    padding-left:10px;
+    padding-right:10px;
+    margin-top:5px;
+    color:#ffffff
+}
+button{
+    /* border:none;
+    border-radius:5px;
+    padding-left:8px;
+    padding-right:8px; */
+    background-color:#ffff;
+    color:#0085CA;
+    height:25px;
+    width:70px;
+    border:none;
+    cursor:pointer;
+    border-radius:10px;
+    margin-left:15px;
+    padding-right:10px;
+    padding-left: 10px;
+}
+.dltbtn{
+    cursor:pointer;
+    position:absolute;
+    left:900px;
+}
+.expanseName{
+    position:absolute;
+    left:10px;
+}
+.expanseDate{
+    position:absolute;
+    left:200px;
+}
+#statusbtn{
+    position:absolute;
+    left:400px;
+}
+.expanseAmount{
+    position:absolute;
+    left:650px;
+}
+.expanseRow {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px;
+    margin-bottom: 5px;
+    background-color: #000;
+    color: white;
+    font-size: 18px;
+}
+
+.expanseName,
+.expanseDate,
+.statusbtn,
+.expanseAmount,
+.dltbtn {
+    margin: 0 10px; /* spacing between each element */
+}
+
+
+
+
+

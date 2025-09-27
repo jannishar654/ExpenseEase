@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Accounts</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" crossorigin="anonymous" />
+  <link rel="stylesheet" href="/accounts.css">
+  <!-- <script>
+    var initialBalanceFromServer = <%= userAccount?.balance || 0 %>;
+  </script> -->
+  <script>
+    const initialBalanceFromServer = <%- JSON.stringify(userAccount?.balance || 0) %>;
+  </script>
+  
+
+</head>
+<body>
+  <input type="checkbox" id="checkbox">
+  <div id="main">
+    <label for="checkbox"><i id="bars" class="fa-solid fa-bars"></i></label>
+    <div id="menubar">
+      <div class="menuElements"><i class="fa-solid fa-house"></i><a href="/index"> Home</a></div>
+      <div class="menuElements"><i class="fa-solid fa-file-invoice"></i><a href="/accounts">Account</a></div>
+      <div class="menuElements"><i class="fa-solid fa-tent-arrow-left-right"></i><a href="/accounts/transactions">Transactions</a></div>
+      <!-- <div class="menuElements"><i class="fa-solid fa-coins"></i><a href="#">Balance</a></div>
+      <div class="menuElements"><i class="fa-solid fa-gear"></i><a href="#">Settings</a></div> -->
+      <div class="menuElements"><i class="fa-solid fa-right-to-bracket"></i><a href="/logout">Log Out</a></div>
+    </div>
+  </div>
+
+  <!--=============Expanses===============-->
+  <div id="container">
+    <div id="balanceExpanse">
+      <div class="balanceExpanseBox" id="Balance">
+        ₹<%= userAccount?.balance || 0 %>
+      </div>
+      <div class="balanceExpanseBox" id="Expanse">
+        Expanse: ₹<%= userAccount?.transactions?.reduce((acc, t) => acc + Number(t.amount), 0) || 0 %>
+      </div>
+      <form id="form_1">
+        <input type="number" id="balanceInputBox" placeholder="Enter your budget">
+        <button id="balanceInputBoxbtn" type="submit">Submit</button>
+      </form>
+    </div>
+
+    <div class="inputBoxes">
+      <form id="form_2">
+        <input id="ExpanseType" type="text" placeholder="Enter expanse details (e.g. Veggies)" required>
+        <input id="price" type="number" placeholder="Enter the amount spent" required>
+        <button id="button" type="submit">Submit</button>
+      </form>
+    </div>
+
+    <div id="ExpanseDetails">
+      <div id="transactionHeader"><h3>Transactions</h3></div>
+
+      <% if (currentTransactions && currentTransactions.length > 0) { %>
+        <h3>Current Transactions</h3>
+        <ul>
+          <% currentTransactions.forEach(t => { %>
+            <li><%= t.description %> - ₹<%= t.amount %> on <%= t.date %></li>
+          <% }) %>
+        </ul>
+      <% } else { %>
+        <p>No new transactions in this session.</p>
+      <% } %>
+      
+    </div>
+
+    <!-- ✅ Save Account Button -->
+    <button onclick="submitAccountData()" 
+    style="display: block; width: fit-content; margin: 20px auto; padding: 0px 40px; background: linear-gradient(135deg, #00c0ff, #0077ff); color: white; border: none;
+    border-radius: 35px; font-size: 16px; font-weight: bold; cursor: pointer; text-align: center; white-space: nowrap; line-height: 20px; box-shadow: 0 6px 12px rgba(0,0,0,0.3); transition: background 0.3s ease;">
+    Save Data
+</button>
+
+
+
+
+
+  </div>
+
+  <script src="/accounts.js"></script>
+</body>
+</html>

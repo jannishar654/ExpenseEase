@@ -1,0 +1,93 @@
+body {
+    margin: 0;
+    padding: 0;
+}
+
+.signupbox {
+    height: 100vh;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-color: #a3dffa;
+    box-shadow: 0px 0px 5px;
+    background: linear-gradient(#0085CA, #CCCCCC)
+}
+
+#LogInButton:hover {
+    /* background-color: #6c757d; */
+    background-color: #56df72;
+    color: #244a5d;
+    box-shadow: 6px 6px 10px rgba(67, 174, 198, 0.801);
+}
+
+#sign_up {
+    height: 400px;
+    width: 90%;
+    max-width: 400px;
+    box-shadow: 0 0 10px rgba(178, 233, 245, 0.801);
+    background-color: rgb(0, 0, 0);
+    border-radius: 15px;
+    text-align: center;
+    transition: 0.3s;
+}
+
+.input {
+    height: 40px;
+    width: 70%;
+    margin: 15px;
+    border-radius: 8px;
+    border: none;
+}
+
+
+#LogInButton {
+    margin: 20px 50px 20px 50px;
+    font-size: 20px;
+    border-radius: 8px;
+    background-color: #6674CC;
+    color: white;
+    padding: 5px 20px;
+    border: none;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+h3 {
+    font-weight: bold;
+    font-size: 30px;
+    font-family: "Inknut Antiqua", serif;;
+    color:white;
+}
+
+a {
+    text-decoration: none;
+}
+span{
+    color:white;
+}
+span a{
+    color:#6674CC;
+}
+
+/* Responsive Section */
+@media (max-width: 768px) {
+    #sign_up {
+        height: auto;
+        padding: 20px;
+    }
+
+    .input {
+        width: 80%;
+    }
+
+    #signUpButton,
+    #loginButton {
+        margin: 10px;
+        font-size: 18px;
+    }
+
+    h3 {
+        font-size: 24px;
+    }
+}

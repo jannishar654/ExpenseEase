@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home Page</title>
+
+   
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+        integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+  
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Roboto:wght@100;300;400;500;700;900&display=swap"
+        rel="stylesheet">
+
+    
+    <link rel="stylesheet" href="/style.css"> <!-- Make sure this is in /public -->
+</head>
+
+<body>
+
+    <input type="checkbox" id="checkbox">
+    <div id="main">
+        <label for="checkbox">
+            <i id="bars" class="fa-solid fa-bars"></i>
+        </label>
+
+        <!--============ Side Menu Bar ===============-->
+        <div id="menubar">
+            <div class="menuElements">
+                <i class="fa-solid fa-house"></i>
+                <a href="/"> Home</a>
+                <label for="checkbox">
+                    <i id="cross" class="fa-solid fa-xmark"></i>
+                </label>
+            </div>
+            <div class="menuElements">
+                <i class="fa-solid fa-file-invoice"></i>
+                <a href="/accounts">Account</a>
+            </div>
+            <div class="menuElements">
+                <i class="fa-solid fa-tent-arrow-left-right"></i>
+                <a href="/accounts/transactions">Transactions</a>
+            </div>
+            <!-- <div class="menuElements">
+                <i class="fa-solid fa-coins"></i>
+                <a href="/balance">Balance</a>
+            </div>
+            <div class="menuElements">
+                <i class="fa-solid fa-gear"></i>
+                <a href="/settings">Settings</a>
+            </div> -->
+            <div class="menuElements">
+                <i class="fa-solid fa-right-to-bracket"></i>
+                <a href="/logout">Log Out</a>
+            </div>
+        </div>
+
+        <!--============== Dashboard ====================-->
+        <div class="dashboard">
+
+            <!--================ Balance Element =================-->
+            <div id="totalBalance" class="dashboardElement">
+                <div id="balanceHeader">
+                    <h3>Transaction Summary</h3>
+                </div>
+                <div id="container">
+                    <div id="budget">
+                        <img src="/images/pie1.png" alt="Pie Chart 1">
+                    </div>
+                    <div id="balance">
+                        <img src="/images/pie2.png" alt="Pie Chart 2">
+                    </div>
+                </div>
+            </div>
+
+            <!--================ Transaction Element =================-->
+            <div class="dashboardElement" id="transactions">
+                <div id="transactionHeader">
+                    <h3>Transactions</h3>
+                    <button id="button">View All</button>
+                </div>
+
+                <% for (let i = 0; i < 8; i++) { %>
+                    <div class="transactionColumns">
+                        <h3>YouTube</h3>
+                        <p>Dec 21</p><button>Pending</button>
+                        <p>120 INR</p>
+                    </div>
+                    <hr>
+                <% } %>
+
+            </div>
+
+            <!--================ Statistics Element =================-->
+            <div id="TS">
+                <div class="dashboardElement" id="statisticsElement">
+                    <div id="statHeader">
+                        <h3>Expanse Statistics</h3>
+                        <button>Monthly</button>
+                    </div>
+                    <div class="statCollectBars">
+                        <div class="statBars" id="statBar1">Jan</div>
+                        <div class="statBars" id="statBar2">Feb</div>
+                        <div class="statBars" id="statBar3">Mar</div>
+                        <div class="statBars" id="statBar4">Apr</div>
+                        <div class="statBars" id="statBar5">May</div>
+                        <div class="statBars" id="statBar6">June</div>
+                    </div>
+                </div>
+
+                <!--================ Upcoming Payments =================-->
+                <div class="dashboardElement" id="upcomingPaymentElement">
+                    <div id="paymentBar">
+                        <h3>Upcoming Payments</h3>
+                        <button id="button">View All</button>
+                    </div>
+
+                    <% for (let i = 0; i < 4; i++) { %>
+                        <div class="payments">
+                            <h3>Figma Membership</h3>
+                            <p>Today</p>
+                            <h4>Payment Links</h4>
+                            <p>1200 INR</p>
+                        </div>
+                    <% } %>
+
+                </div>
+            </div>
+
+        </div>
+    </div>
+</body>
+
+</html>

@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>All Transactions</title>
+  <link rel="stylesheet" href="/transactions.css">
+</head>
+<body>
+  <h1>Transactions for <%= userName %></h1>
+  <table>
+    <thead>
+      <tr>
+        <th>Description</th>
+        <th>Amount (₹)</th>
+        <th>Date</th>
+      </tr>
+    </thead>
+    <tbody>
+      <% transactions.forEach(t => { %>
+        <tr>
+          <td><%= t.description %></td>
+          <td><%= t.amount %></td>
+          <!-- <td><%= t.date %></td> -->
+          <td>
+            <% if (t.date) { %>
+              <%= new Date(t.date).toLocaleString('en-GB', {
+                day: '2-digit',
+                month: 'long',
+                year: 'numeric',
+                hour: '2-digit',
+                minute: '2-digit',
+                hour12: true
+              }) %>
+            <% } else { %>
+              No Date
+            <% } %>
+          </td>
+          
+        </tr>
+      <% }) %>
+    </tbody>
+  </table>
+  <a href="/accounts/transactions/export-pdf" class="export-btn">📄 Export to PDF</a>
+
+  <a href="/accounts">← Back to Account</a>
+  <footer>
+    
+    <div class="footer-rights">www.expanseEase.com | All rights reserved</div>
+  </footer>
+  
+</body>
+</html>

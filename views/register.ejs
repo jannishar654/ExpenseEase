@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Register ExpanseEase</title>
+  <link href="https://fonts.googleapis.com/css2?family=Pacifico&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/register.css"> 
+</head>
+
+<body>
+    <% if (success) { %>
+        <div style="color: green; font-weight: bold;"><%= success %></div>
+      <% } %>
+      
+      <% if (error) { %>
+        <div style="color: red; font-weight: bold;"><%= error %></div>
+      <% } %>
+  <div class="registerbox">
+    <div id="register">
+      <h3>ExpanseEase</h3>
+      <form id="form" action="/signup" method="POST">
+        <input class="input" name="username" type="text" placeholder="Enter your name" required>
+        <input class="input" name="email" type="email" placeholder="Email Address" required>
+        <input class="input" name="phoneNo" type="text" placeholder="Phone number" required>
+        <input class="input" name="password" type="password" placeholder="Password" required>
+        
+        <button type="submit" id="RegisterButton" style="text-decoration: none; padding: 10px 20px; color: white; border-radius: 5px; display: inline-block; background-color: #4CAF50;">
+          Register
+        </button>
+      </form>
+    </div>
+  </div>
+</body>
+
+</html>

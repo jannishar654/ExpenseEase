@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ExpanseEase</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:ital@1&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css?family=Syne" rel="stylesheet">
+    <link rel="stylesheet" href="front.css">
+</head>
+
+<body>
+    <header>
+        <nav>
+            <div class="left"
+                style="color: #eef3f6; font-size: 30px; letter-spacing: 2px; font-family: 'Syne';">
+                ExpanseEase</div>
+            <div class="right">
+                <ul >
+                    <li><a href="#firstSection" style="color:#00E8DA">Home </a></li>
+                    <li><a href="/abouts">About</a></li>
+                    <li><a href="/terms">Terms & Condition</a></li>
+                    <li><a href="#fifthSection">Contact </a></li>
+                    <li> <i class="fa-solid fa-right-to-bracket"></i>
+                        <a href="/login">Log In</a>
+                    </li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="firstSection" id="firstSection">
+            
+            <div class="leftSection">
+                <br> <br>
+                <text style ="font-size: 75px; color:#ffffff">Welcome to ExpanseEase</text>
+                <div>
+
+                </div>
+                <br>
+                <span id="element"></span>
+            </div>
+            <div class="rightSection">
+                <br> <br><br> <br>
+                
+               
+               
+                <img id="front" src="images/front.jpg" style="border: 2px solid #cccccc ; border-radius: 2px;"
+                    alt="ExpanseEase">
+            </div>
+        </section>
+        <hr>
+
+        <hr>
+
+       
+        <section class="fifthSection" id="fifthSection">
+            <h1 style="font-size: 40px; font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;font-size: 65px; ">
+                Contact Us</h1>
+            <div class="contact-details">
+                <br> <br> 
+                <h2>Get in touch with us</h2>
+                <ul>
+                    <li><i class="fa fa-phone"></i><img src="images/phoneicon.png" alt="phoneicon" class="phoneicon"> Phone:
+                        +91 9999999999</li>
+                    <li><i class="fa fa-envelope"></i><img src="images/gmailicon.png" alt="gmailicon" class="gmailicon"> Email:
+                        expanseease@gmail.com</li>
+
+                    <li><i class="fa fa-facebook"></i><img src="images/fbicon.png" alt="fblogo" class="fbicon"><a href="#"
+                            target="_blank"><text style="color: #ffffff;">facebook</text></a></li>
+                    <li><i class="fa fa-instagram"></i><img src="images/insta icon.png" alt="instaicon" class="instaicon"> <a
+                            href="#" target="_blank"><text style="color: #ffffff;">instagram</text></a></li>
+                    <li><i class="fa fa-whatsapp"></i><img src="images/whatsapp icon.png" alt="whatsappicon"
+                            class="whatsappicon"> WhatsApp: +91 9999999999</li>
+                </ul>
+            </div>
+
+            <div class="message-form">
+                <h2> Feedback</h2>
+                <form action="#" method="post">
+                    <label for="name">Name:</label>
+                    <input type="text" id="name" name="name" required>
+
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" name="email" required>
+
+                    <label for="message">Message:</label>
+                    <textarea id="message" name="message" rows="4" required></textarea>
+
+                    <button id="sendBtn" type="submit">Send Message</button>
+                </form>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <div class="footer">
+            <div class="footer-second"></div>
+            <div class="footer-third"></div>
+            <div class="footer-fourth"></div>
+        </div>
+        <div class="footer-rights">www.expanseEase.com | All rights reserved</div>
+    </footer>
+    <script src="https://unpkg.com/typed.js@2.1.0/dist/typed.umd.js"></script>
+    <script>
+        var typed = new Typed('#element', {
+            strings: ['', 'Start managing your finances today!'],
+            typeSpeed: 50,
+        });
+    </script>
+</body>
+
+</html>

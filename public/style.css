@@ -1,0 +1,346 @@
+*{
+    margin:0;
+    padding:0;
+}
+body{
+    height:100vh;
+    width:100%;
+    /* background-image: linear-gradient(to bottom right,#5AB2FF,#D4F6FF);  */
+    background:linear-gradient(#0085CA,#CCCCCC);
+    font-family: 'calibri';
+    font-weight: 400;
+    font-style: normal;
+}
+#main{
+    height:100vh;
+    width:100%;
+    display:flex;
+}
+#menubar{
+    height:100vh;
+    width:300px;
+    box-shadow: 0 0 10px rgba(178, 233, 245, 0.801);
+    background-color: rgba(255, 255, 255, 0.297);
+    position:absolute;
+    left:-350px;
+   
+}
+#bars{
+    font-size: 30px;
+    position:absolute;
+    left:16px;
+    top:30px;
+   
+}
+#cross{
+    position:absolute;
+    left:270px;
+    top:7px;
+}
+label{
+    cursor:pointer;
+}
+#checkbox{
+   display: none;
+}
+.menuElements{
+    height:60px;
+    width:100%;
+    font-size: 30px;
+    line-height:60px;
+   
+}
+.menuElements a{
+    position:absolute;
+    left:40px;
+    text-decoration: none;
+    color:black;
+}
+#checkbox:checked ~ #main #menubar{
+    left:5px;
+}
+#checkbox:checked ~ #main #bars{
+    opacity:0;
+}
+.menuElements:hover{
+    box-shadow: 0 0 3px white;
+}
+#bars:hover{
+    font-size:33px;
+}
+#cross:hover{
+    font-size: 32px;
+}
+/* ====================================Dashboard================================== */
+.dashboard{
+    height:90vh;
+    width:65%;
+   
+    position:absolute;
+    left:400px;
+    top:40px;
+    display:flex;
+    flex-wrap:wrap;
+}
+/*================Accounts section==================*/
+#totalBalance{
+    height:33.33vh;
+    width:900px;
+    background-color:rgba(255, 255, 255, 0.221);
+   
+    border-radius:15px;
+}
+#balanceHeader{
+    margin:10px;
+    display: flex;
+    justify-content: space-between;
+    font-family: 'calibri';
+}
+button{
+    border:none;
+    border-radius:5px;
+    padding-left:4px;
+    padding-right:4px;
+}
+#container{
+    height:80%;
+    width:100%;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    
+}
+#budget{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height:0;
+    width:0;
+    box-shadow:0 0 10px white;
+    border-radius:50%;
+    background-image:linear-gradient(to left,#5AB2FF,#D4F6FF); 
+}
+#balance{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height:0px;
+    width:0px;
+    border-radius:50%;
+    background-color: #5AB2FF;
+}
+#expanse{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height:100px;
+    width:150px;
+    box-shadow:0 0 10px white;
+    border-radius:20%;
+    background-image:linear-gradient(to right,#5AB2FF,#D4F6FF);
+}
+img{
+    width: 300px;
+   
+}
+
+/*================Transactions section==================*/
+#transactions{
+    height:55vh;
+    width:300px;
+    background-color:#FEFAE0;
+    border-radius:15px;
+    margin-top:10px;
+}
+#transactionHeader{
+    margin:10px;
+    display: flex;
+    justify-content: space-between;
+    font-family: 'calibri';
+}
+.transactionColumns{
+    height:35px;
+    width:90%;
+    display:flex;
+    justify-content:space-between;
+    margin-top:5px;
+    border-radius:10px;
+    margin-left:20px;
+    transition:0.25s;
+    align-items: center;
+    padding:0 5px 0 5px; 
+    font-size: small;
+}
+/*================Stats section==================*/
+#statisticsElement{
+    height:25vh;
+    width:590px;
+    margin:10px;
+    background-color:rgba(255, 255, 255, 0.221);
+    border-radius:15px;
+ 
+}
+#statHeader{
+    margin:10px;
+    display: flex;
+    justify-content: space-between;
+    font-family: 'calibri';
+}
+.statBars{
+    height:100px;
+    width: 35px;
+    border-radius:15px;
+     background-image:linear-gradient(#D4F6FF,#5AB2FF);
+     margin-bottom: 10px;
+     align-content: end;
+     padding:0 0 2px 10px;
+     transition:0.2s;
+     color:white;
+}
+.statBars:hover{
+    box-shadow: 1px 1px 10px white;
+}
+.statCollectBars{
+    height:20vh;
+    width:100%;
+  
+    display:flex;
+    justify-content: space-evenly;
+    align-items:flex-end; 
+}
+#statBar1{
+    height:100px; 
+}
+#statBar2{
+    height:60px;
+}
+#statBar3{
+    height:100px;
+}
+#statBar4{
+    height:30px;
+}
+#statBar5{
+    height:90px;
+}
+#statBar6{
+    height:80px;  
+}
+/*================Upcoming Payments section==================*/
+#upcomingPaymentElement{
+    height:28vh;
+    width:590px;
+    margin-top: 50px;
+    margin-left: 15px;
+    background-color:rgba(255, 255, 255, 0.221);
+    border-radius:15px;
+    position:absolute;
+    left:300px;
+    top:438px;
+}
+.payments{
+    height:35px;
+    width:90%;
+    display:flex;
+    justify-content:space-between;
+    margin-top:5px;
+    border-radius:10px;
+    margin-left:20px;
+    transition:0.25s;
+    align-items: center;
+    padding:0 5px 0 5px;    
+}
+.payments:hover{
+    box-shadow:0 0 20px white;
+}
+#paymentBar{
+    margin:10px;
+    display: flex;
+    justify-content: space-between;
+    font-family: 'calibri';
+    
+}
+#paymentBar h3{
+    font-weight: 400;
+}
+#button{
+    border:none;
+    border-radius:5px;
+    padding:1px 3px 1px 3px;
+    color:white;
+    background-color:black;
+    height:20px;
+    cursor:pointer;
+}
+.payments > h3,p,h4{
+    font-size:14px;
+}
+/* Default Styles (for larger screens) */
+
+/* Responsive Styles */
+@media (max-width: 768px) {
+    #menubar {
+        width: 250px;
+        left: -300px;
+    }
+
+    #dashboard {
+        width: 100%;
+        left: 0;
+        padding: 10px;
+    }
+
+    #totalBalance, #statisticsElement, #upcomingPaymentElement {
+        width: 90%;
+        margin: 10px auto;
+    }
+
+    #transactions {
+        width: 90%;
+        margin: 20px auto;
+    }
+
+    .menuElements {
+        font-size: 24px;
+        line-height: 50px;
+    }
+}
+
+@media (max-width: 480px) {
+    #menubar {
+        width: 200px;
+        left: -220px;
+    }
+
+    #dashboard {
+        flex-wrap: wrap;
+    }
+
+    #totalBalance, #statisticsElement, #upcomingPaymentElement, #transactions {
+        width: 100%;
+        margin: 10px auto;
+    }
+
+    #balanceHeader, #transactionHeader, #paymentBar {
+        font-size: 14px;
+        flex-direction: column;
+    }
+
+    .menuElements {
+        font-size: 20px;
+        line-height: 40px;
+    }
+
+    .statBars {
+        width: 25px;
+    }
+}
+
+#TS{
+    height:504.53px;
+    width:600px;
+    display:flex;
+    flex-direction: column;
+    
+
+}
